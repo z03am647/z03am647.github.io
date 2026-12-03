@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Webクローラー×Jevで「確度の高いサイト」を探す実験（note記事の要約）"
-date: 2026-12-03 23:00:00 +09:00
+date: 2026-12-03 22:00:00 +09:00
 categories: [AI開発]
 tags: [HermesAgent, OpenRouter, JevAI]
 ---
